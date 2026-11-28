@@ -1,11 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/pytorch-day-korea-2026-faq/12551",
-    "https://discuss.pytorch.kr/t/pytorch-day-korea-2026/12548",
-    "https://discuss.pytorch.kr/t/ai/12547",
-    "https://www.aitimes.com/news/articleView.html?idxno=217542",
-    "https://www.aitimes.com/news/articleView.html?idxno=217523",
-    "https://www.aitimes.com/news/articleView.html?idxno=217531",
-    "https://www.aitimes.com/news/articleView.html?idxno=217544",
     "https://www.aitimes.com/news/articleView.html?idxno=217536",
     "https://discuss.pytorch.kr/t/11-22-11-30-ai/12578",
     "https://discuss.pytorch.kr/t/11-25-aws-ai/12577",
@@ -98,5 +91,12 @@
     "https://discuss.pytorch.kr/t/12-09-ai/12679",
     "https://discuss.pytorch.kr/t/12-08-ai-ready-lab-ai/12678",
     "https://discuss.pytorch.kr/t/fast-anything-rust/12655",
-    "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652"
+    "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652",
+    "https://www.aitimes.com/news/articleView.html?idxno=217901",
+    "https://www.aitimes.com/news/articleView.html?idxno=217900",
+    "https://www.aitimes.com/news/articleView.html?idxno=217899",
+    "https://www.aitimes.com/news/articleView.html?idxno=217898",
+    "https://www.aitimes.com/news/articleView.html?idxno=217897",
+    "https://discuss.pytorch.kr/t/acl/12686",
+    "https://discuss.pytorch.kr/t/shrink-anything/12675"
 ]
