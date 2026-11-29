@@ -1,5 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/hugging-face/12636",
     "https://www.aitimes.com/news/articleView.html?idxno=217790",
     "https://www.aitimes.com/news/articleView.html?idxno=217622",
     "https://www.aitimes.com/news/articleView.html?idxno=217799",
@@ -98,5 +97,6 @@
     "https://www.aitimes.com/news/articleView.html?idxno=217911",
     "https://www.aitimes.com/news/articleView.html?idxno=217910",
     "https://www.aitimes.com/news/articleView.html?idxno=217913",
-    "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673"
+    "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673",
+    "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693"
 ]
