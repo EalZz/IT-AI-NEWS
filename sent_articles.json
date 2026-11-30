@@ -1,7 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217825",
-    "https://www.aitimes.com/news/articleView.html?idxno=217816",
-    "https://www.aitimes.com/news/articleView.html?idxno=217808",
     "https://discuss.pytorch.kr/t/phai-m1-ltx-2-5-cg/12661",
     "https://www.aitimes.com/news/articleView.html?idxno=217831",
     "https://www.aitimes.com/news/articleView.html?idxno=217826",
@@ -98,5 +95,8 @@
     "https://www.aitimes.com/news/articleView.html?idxno=217928",
     "https://www.aitimes.com/news/articleView.html?idxno=217929",
     "https://www.aitimes.com/news/articleView.html?idxno=217942",
-    "https://www.aitimes.com/news/articleView.html?idxno=217941"
+    "https://www.aitimes.com/news/articleView.html?idxno=217941",
+    "https://www.aitimes.com/news/articleView.html?idxno=217939",
+    "https://www.aitimes.com/news/articleView.html?idxno=217938",
+    "https://discuss.pytorch.kr/t/unkernel-linux-cloudflare-workers-feat/12689"
 ]
