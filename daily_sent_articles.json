@@ -1,13 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217557",
-    "https://www.aitimes.com/news/articleView.html?idxno=217572",
-    "https://discuss.pytorch.kr/t/ecc-claude-code-codex-everything-claude-code/12585",
-    "https://discuss.pytorch.kr/t/11-22-naver-connect-robotics-cup-2026/12584",
-    "https://discuss.pytorch.kr/t/llm-21-gpt-qwen-21-21-f-100-98/12583",
-    "https://discuss.pytorch.kr/t/ai-oracle-ai-startup-bootcamp-2/12582",
-    "https://discuss.pytorch.kr/t/topic/12581",
-    "https://www.aitimes.com/news/articleView.html?idxno=217633",
-    "https://www.aitimes.com/news/articleView.html?idxno=217630",
     "https://www.aitimes.com/news/articleView.html?idxno=217632",
     "https://www.aitimes.com/news/articleView.html?idxno=217629",
     "https://www.aitimes.com/news/articleView.html?idxno=217637",
@@ -98,5 +89,14 @@
     "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
     "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693",
     "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673",
-    "https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690"
+    "https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690",
+    "https://www.aitimes.com/news/articleView.html?idxno=217959",
+    "https://www.aitimes.com/news/articleView.html?idxno=217958",
+    "https://www.aitimes.com/news/articleView.html?idxno=217957",
+    "https://www.aitimes.com/news/articleView.html?idxno=217923",
+    "https://www.aitimes.com/news/articleView.html?idxno=217934",
+    "https://discuss.pytorch.kr/t/smolvm-ai-vm/12692",
+    "https://discuss.pytorch.kr/t/unkernel-linux-cloudflare-workers-feat/12689",
+    "https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670",
+    "https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688"
 ]
