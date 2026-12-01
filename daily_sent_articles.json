@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217632",
-    "https://www.aitimes.com/news/articleView.html?idxno=217629",
-    "https://www.aitimes.com/news/articleView.html?idxno=217637",
-    "https://discuss.pytorch.kr/t/2027-1/12594",
-    "https://discuss.pytorch.kr/t/radixark-1-200-qwen3-8-27b-daisyrose-27b-feat-miles/12588",
-    "https://discuss.pytorch.kr/t/dsa-6-llm/12589",
-    "https://discuss.pytorch.kr/t/pytorch-pytorch-deepdive/12593",
-    "https://discuss.pytorch.kr/t/receipts/12592",
-    "https://www.aitimes.com/news/articleView.html?idxno=217653",
-    "https://www.aitimes.com/news/articleView.html?idxno=217650",
     "https://www.aitimes.com/news/articleView.html?idxno=217649",
     "https://www.aitimes.com/news/articleView.html?idxno=217648",
     "https://www.aitimes.com/news/articleView.html?idxno=217644",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/smolvm-ai-vm/12692",
     "https://discuss.pytorch.kr/t/unkernel-linux-cloudflare-workers-feat/12689",
     "https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670",
-    "https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688"
+    "https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688",
+    "https://www.aitimes.com/news/articleView.html?idxno=218001",
+    "https://www.aitimes.com/news/articleView.html?idxno=218003",
+    "https://www.aitimes.com/news/articleView.html?idxno=217977",
+    "https://www.aitimes.com/news/articleView.html?idxno=217991",
+    "https://www.aitimes.com/news/articleView.html?idxno=217994",
+    "https://discuss.pytorch.kr/t/pphtml-bd-ppt-html-html-ppt-vba-webview2/12709",
+    "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
+    "https://discuss.pytorch.kr/t/olmicro-ai2-1-707-275m-2-7b-5/12698",
+    "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
+    "https://discuss.pytorch.kr/t/gpu-unlock-geforce-rtx-fp16-bf16-linux/12707"
 ]
