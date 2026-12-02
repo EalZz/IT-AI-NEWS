@@ -1,9 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673",
-    "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693",
-    "https://www.aitimes.com/news/articleView.html?idxno=217915",
-    "https://www.aitimes.com/news/articleView.html?idxno=217912",
-    "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
     "https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688",
     "https://www.aitimes.com/news/articleView.html?idxno=217873",
     "https://www.aitimes.com/news/articleView.html?idxno=217921",
@@ -98,5 +93,10 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218010",
     "https://www.aitimes.com/news/articleView.html?idxno=218021",
     "https://www.aitimes.com/news/articleView.html?idxno=218013",
-    "https://discuss.pytorch.kr/t/human-in-the-loop-01-04/12712"
+    "https://discuss.pytorch.kr/t/human-in-the-loop-01-04/12712",
+    "https://www.aitimes.com/news/articleView.html?idxno=218026",
+    "https://www.aitimes.com/news/articleView.html?idxno=218037",
+    "https://www.aitimes.com/news/articleView.html?idxno=218031",
+    "https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-parse-1-889/12669",
+    "https://discuss.pytorch.kr/t/12-22-ai-red-team-300/12718"
 ]
