@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217649",
-    "https://www.aitimes.com/news/articleView.html?idxno=217648",
-    "https://www.aitimes.com/news/articleView.html?idxno=217644",
-    "https://discuss.pytorch.kr/t/topic/12600",
-    "https://discuss.pytorch.kr/t/nvidia-daqiri-2026-11-500gb-gpu-feat-berkeley-lab/12595",
-    "https://www.aitimes.com/news/articleView.html?idxno=217664",
-    "https://www.aitimes.com/news/articleView.html?idxno=217657",
-    "https://www.aitimes.com/news/articleView.html?idxno=217662",
-    "https://www.aitimes.com/news/articleView.html?idxno=217663",
-    "https://www.aitimes.com/news/articleView.html?idxno=217427",
     "https://discuss.pytorch.kr/t/2026-11-16-22-ai-ml/12608",
     "https://discuss.pytorch.kr/t/ai-pyladies-asia-conference-2026/12615",
     "https://discuss.pytorch.kr/t/12-2/12607",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
     "https://discuss.pytorch.kr/t/olmicro-ai2-1-707-275m-2-7b-5/12698",
     "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
-    "https://discuss.pytorch.kr/t/gpu-unlock-geforce-rtx-fp16-bf16-linux/12707"
+    "https://discuss.pytorch.kr/t/gpu-unlock-geforce-rtx-fp16-bf16-linux/12707",
+    "https://www.aitimes.com/news/articleView.html?idxno=218044",
+    "https://www.aitimes.com/news/articleView.html?idxno=218043",
+    "https://www.aitimes.com/news/articleView.html?idxno=218025",
+    "https://www.aitimes.com/news/articleView.html?idxno=218039",
+    "https://www.aitimes.com/news/articleView.html?idxno=218042",
+    "https://discuss.pytorch.kr/t/topic/12722",
+    "https://discuss.pytorch.kr/t/12-6-12-14-ai/12720",
+    "https://discuss.pytorch.kr/t/amazon-1-1t-ergo-1-kimi-k3-1-pro/12713",
+    "https://discuss.pytorch.kr/t/nvidia-nemotron-3-5-parse-1-889/12669",
+    "https://discuss.pytorch.kr/t/12-22-ai-red-team-300/12718"
 ]
