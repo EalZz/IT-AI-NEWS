@@ -1,10 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217908",
-    "https://www.aitimes.com/news/articleView.html?idxno=217909",
-    "https://www.aitimes.com/news/articleView.html?idxno=217904",
-    "https://www.aitimes.com/news/articleView.html?idxno=217911",
-    "https://www.aitimes.com/news/articleView.html?idxno=217910",
-    "https://www.aitimes.com/news/articleView.html?idxno=217913",
     "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673",
     "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693",
     "https://www.aitimes.com/news/articleView.html?idxno=217915",
@@ -98,5 +92,11 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218016",
     "https://www.aitimes.com/news/articleView.html?idxno=218011",
     "https://www.aitimes.com/news/articleView.html?idxno=218027",
-    "https://www.aitimes.com/news/articleView.html?idxno=218023"
+    "https://www.aitimes.com/news/articleView.html?idxno=218023",
+    "https://www.aitimes.com/news/articleView.html?idxno=218006",
+    "https://www.aitimes.com/news/articleView.html?idxno=218032",
+    "https://www.aitimes.com/news/articleView.html?idxno=218010",
+    "https://www.aitimes.com/news/articleView.html?idxno=218021",
+    "https://www.aitimes.com/news/articleView.html?idxno=218013",
+    "https://discuss.pytorch.kr/t/human-in-the-loop-01-04/12712"
 ]
