@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217948",
-    "https://www.aitimes.com/news/articleView.html?idxno=217934",
     "https://www.aitimes.com/news/articleView.html?idxno=217947",
     "https://www.aitimes.com/news/articleView.html?idxno=217917",
     "https://www.aitimes.com/news/articleView.html?idxno=217954",
@@ -98,5 +96,7 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218058",
     "https://www.aitimes.com/news/articleView.html?idxno=218051",
     "https://www.aitimes.com/news/articleView.html?idxno=218055",
-    "https://www.aitimes.com/news/articleView.html?idxno=218048"
+    "https://www.aitimes.com/news/articleView.html?idxno=218048",
+    "https://www.aitimes.com/news/articleView.html?idxno=218062",
+    "https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724"
 ]
