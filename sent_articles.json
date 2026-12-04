@@ -1,10 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218003",
-    "https://www.aitimes.com/news/articleView.html?idxno=217977",
-    "https://www.aitimes.com/news/articleView.html?idxno=217991",
-    "https://www.aitimes.com/news/articleView.html?idxno=217994",
-    "https://www.aitimes.com/news/articleView.html?idxno=217995",
-    "https://www.aitimes.com/news/articleView.html?idxno=218001",
     "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
     "https://discuss.pytorch.kr/t/pphtml-bd-ppt-html-html-ppt-vba-webview2/12709",
     "https://www.aitimes.com/news/articleView.html?idxno=217975",
@@ -98,5 +92,11 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218101",
     "https://www.aitimes.com/news/articleView.html?idxno=218103",
     "https://discuss.pytorch.kr/t/molmoweb-2-27b/12742",
-    "https://discuss.pytorch.kr/t/kg-ict-ai-ax-12-21/12741"
+    "https://discuss.pytorch.kr/t/kg-ict-ai-ax-12-21/12741",
+    "https://www.aitimes.com/news/articleView.html?idxno=218122",
+    "https://www.aitimes.com/news/articleView.html?idxno=218123",
+    "https://www.aitimes.com/news/articleView.html?idxno=218119",
+    "https://www.aitimes.com/news/articleView.html?idxno=218107",
+    "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
+    "https://discuss.pytorch.kr/t/ai-2026-python-ai/12744"
 ]
