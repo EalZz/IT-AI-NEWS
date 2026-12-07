@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217835",
-    "https://www.aitimes.com/news/articleView.html?idxno=217833",
-    "https://discuss.pytorch.kr/t/prismml-fp16-90-5-93gb-ternary-bonsai-2-5-27b/12653",
-    "https://discuss.pytorch.kr/t/12-05-dify-dify-new-agent-ai/12665",
-    "https://discuss.pytorch.kr/t/phai-m1-ltx-2-5-cg/12661",
-    "https://discuss.pytorch.kr/t/rocket-microsoft-ai-mai-base-2/12654",
-    "https://discuss.pytorch.kr/t/hugging-face/12636",
-    "https://www.aitimes.com/news/articleView.html?idxno=217874",
-    "https://www.aitimes.com/news/articleView.html?idxno=217875",
-    "https://www.aitimes.com/news/articleView.html?idxno=217878",
     "https://www.aitimes.com/news/articleView.html?idxno=217867",
     "https://www.aitimes.com/news/articleView.html?idxno=217882",
     "https://discuss.pytorch.kr/t/inkworks-3d/12676",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/anthropic-openai-nsa-pqc/12750",
     "https://discuss.pytorch.kr/t/coldweight/12754",
     "https://discuss.pytorch.kr/t/codeflow-llm/12733",
-    "https://discuss.pytorch.kr/t/receipts-0-3-0/12749"
+    "https://discuss.pytorch.kr/t/receipts-0-3-0/12749",
+    "https://www.aitimes.com/news/articleView.html?idxno=218198",
+    "https://www.aitimes.com/news/articleView.html?idxno=218188",
+    "https://www.aitimes.com/news/articleView.html?idxno=218195",
+    "https://www.aitimes.com/news/articleView.html?idxno=218185",
+    "https://www.aitimes.com/news/articleView.html?idxno=218183",
+    "https://discuss.pytorch.kr/t/pdf/12770",
+    "https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769",
+    "https://discuss.pytorch.kr/t/seedance-2-5-flash-8-1-55-3-11/12767",
+    "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
+    "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732"
 ]
