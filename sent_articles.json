@@ -1,8 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218067",
-    "https://www.aitimes.com/news/articleView.html?idxno=218070",
-    "https://www.aitimes.com/news/articleView.html?idxno=218063",
-    "https://www.aitimes.com/news/articleView.html?idxno=218074",
     "https://www.aitimes.com/news/articleView.html?idxno=218073",
     "https://www.aitimes.com/news/articleView.html?idxno=218072",
     "https://www.aitimes.com/news/articleView.html?idxno=218054",
@@ -98,5 +94,9 @@
     "https://discuss.pytorch.kr/t/2026-11-30-12-06-ai-ml/12756",
     "https://discuss.pytorch.kr/t/qwen4-35b-a3b-3b-1m-gpu-1-qwen4-feat-sglang-vllm/12752",
     "https://www.aitimes.com/news/articleView.html?idxno=218087",
-    "https://www.aitimes.com/news/articleView.html?idxno=218165"
+    "https://www.aitimes.com/news/articleView.html?idxno=218165",
+    "https://www.aitimes.com/news/articleView.html?idxno=218166",
+    "https://www.aitimes.com/news/articleView.html?idxno=218164",
+    "https://www.aitimes.com/news/articleView.html?idxno=218174",
+    "https://discuss.pytorch.kr/t/awesome-osint-arsenal-osint-753-root/12729"
 ]
