@@ -1,9 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218107",
-    "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
-    "https://discuss.pytorch.kr/t/ai-2026-python-ai/12744",
-    "https://www.aitimes.com/news/articleView.html?idxno=218120",
-    "https://www.aitimes.com/news/articleView.html?idxno=218110",
     "https://www.aitimes.com/news/articleView.html?idxno=218109",
     "https://www.aitimes.com/news/articleView.html?idxno=218113",
     "https://www.aitimes.com/news/articleView.html?idxno=218111",
@@ -98,5 +93,10 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218201",
     "https://www.aitimes.com/news/articleView.html?idxno=218204",
     "https://www.aitimes.com/news/articleView.html?idxno=218202",
-    "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731"
+    "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
+    "https://www.aitimes.com/news/articleView.html?idxno=218205",
+    "https://www.aitimes.com/news/articleView.html?idxno=218158",
+    "https://www.aitimes.com/news/articleView.html?idxno=218203",
+    "https://www.aitimes.com/news/articleView.html?idxno=218189",
+    "https://www.aitimes.com/news/articleView.html?idxno=218196"
 ]
