@@ -1,8 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218100",
-    "https://www.aitimes.com/news/articleView.html?idxno=218121",
-    "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
-    "https://www.aitimes.com/news/articleView.html?idxno=218097",
     "https://www.aitimes.com/news/articleView.html?idxno=218128",
     "https://www.aitimes.com/news/articleView.html?idxno=218134",
     "https://www.aitimes.com/news/articleView.html?idxno=218133",
@@ -98,5 +94,9 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218214",
     "https://www.aitimes.com/news/articleView.html?idxno=218218",
     "https://www.aitimes.com/news/articleView.html?idxno=218217",
-    "https://www.aitimes.com/news/articleView.html?idxno=218215"
+    "https://www.aitimes.com/news/articleView.html?idxno=218215",
+    "https://www.aitimes.com/news/articleView.html?idxno=218225",
+    "https://www.aitimes.com/news/articleView.html?idxno=218221",
+    "https://www.aitimes.com/news/articleView.html?idxno=218222",
+    "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774"
 ]
