@@ -1,12 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217867",
-    "https://www.aitimes.com/news/articleView.html?idxno=217882",
-    "https://discuss.pytorch.kr/t/inkworks-3d/12676",
-    "https://discuss.pytorch.kr/t/12-09-ai/12679",
-    "https://discuss.pytorch.kr/t/12-08-ai-ready-lab-ai/12678",
-    "https://discuss.pytorch.kr/t/fast-anything-rust/12655",
-    "https://discuss.pytorch.kr/t/nari-labs-3-nariq-qwen3-8-27b-10gb-feat-llama-cpp/12652",
-    "https://www.aitimes.com/news/articleView.html?idxno=217901",
     "https://www.aitimes.com/news/articleView.html?idxno=217900",
     "https://www.aitimes.com/news/articleView.html?idxno=217899",
     "https://www.aitimes.com/news/articleView.html?idxno=217898",
@@ -98,5 +90,13 @@
     "https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769",
     "https://discuss.pytorch.kr/t/seedance-2-5-flash-8-1-55-3-11/12767",
     "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
-    "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732"
+    "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732",
+    "https://www.aitimes.com/news/articleView.html?idxno=218236",
+    "https://www.aitimes.com/news/articleView.html?idxno=218235",
+    "https://www.aitimes.com/news/articleView.html?idxno=218211",
+    "https://www.aitimes.com/news/articleView.html?idxno=218212",
+    "https://www.aitimes.com/news/articleView.html?idxno=218227",
+    "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774",
+    "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
+    "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734"
 ]
