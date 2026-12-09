@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217900",
-    "https://www.aitimes.com/news/articleView.html?idxno=217899",
-    "https://www.aitimes.com/news/articleView.html?idxno=217898",
-    "https://www.aitimes.com/news/articleView.html?idxno=217897",
-    "https://discuss.pytorch.kr/t/acl/12686",
-    "https://discuss.pytorch.kr/t/shrink-anything/12675",
-    "https://www.aitimes.com/news/articleView.html?idxno=217915",
-    "https://www.aitimes.com/news/articleView.html?idxno=217912",
-    "https://www.aitimes.com/news/articleView.html?idxno=217913",
-    "https://www.aitimes.com/news/articleView.html?idxno=217911",
     "https://www.aitimes.com/news/articleView.html?idxno=217910",
     "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
     "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693",
@@ -98,5 +88,15 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218227",
     "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774",
     "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
-    "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734"
+    "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734",
+    "https://www.aitimes.com/news/articleView.html?idxno=218273",
+    "https://www.aitimes.com/news/articleView.html?idxno=218250",
+    "https://www.aitimes.com/news/articleView.html?idxno=218247",
+    "https://www.aitimes.com/news/articleView.html?idxno=218259",
+    "https://www.aitimes.com/news/articleView.html?idxno=218268",
+    "https://discuss.pytorch.kr/t/torchtlx/12796",
+    "https://discuss.pytorch.kr/t/torchcodec-1-0-pytorch/12795",
+    "https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794",
+    "https://discuss.pytorch.kr/t/12-20-12-23-ai-ai/12792",
+    "https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785"
 ]
