@@ -1,8 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218139",
-    "https://www.aitimes.com/news/articleView.html?idxno=218142",
-    "https://www.aitimes.com/news/articleView.html?idxno=218141",
-    "https://www.aitimes.com/news/articleView.html?idxno=218140",
     "https://www.aitimes.com/news/articleView.html?idxno=218143",
     "https://www.aitimes.com/news/articleView.html?idxno=218144",
     "https://discuss.pytorch.kr/t/topic/12748",
@@ -98,5 +94,9 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218237",
     "https://www.aitimes.com/news/articleView.html?idxno=218208",
     "https://discuss.pytorch.kr/t/pixel-is-all-you-need/12776",
-    "https://www.aitimes.com/news/articleView.html?idxno=218090"
+    "https://www.aitimes.com/news/articleView.html?idxno=218090",
+    "https://www.aitimes.com/news/articleView.html?idxno=218241",
+    "https://www.aitimes.com/news/articleView.html?idxno=218239",
+    "https://www.aitimes.com/news/articleView.html?idxno=218240",
+    "https://discuss.pytorch.kr/t/inkling-2-mini-6-14-45-feat-hugging-face-trl/12772"
 ]
