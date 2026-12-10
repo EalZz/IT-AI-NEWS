@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=217910",
-    "https://discuss.pytorch.kr/t/2026-11-23-29-ai-ml/12694",
-    "https://discuss.pytorch.kr/t/h100-6pf-moe-full-fine-tuning-ml/12693",
-    "https://discuss.pytorch.kr/t/dfly2-kv-top-k-drafter/12673",
-    "https://discuss.pytorch.kr/t/kumo-engine-gnn-nvidia/12690",
-    "https://www.aitimes.com/news/articleView.html?idxno=217959",
-    "https://www.aitimes.com/news/articleView.html?idxno=217958",
-    "https://www.aitimes.com/news/articleView.html?idxno=217957",
-    "https://www.aitimes.com/news/articleView.html?idxno=217923",
-    "https://www.aitimes.com/news/articleView.html?idxno=217934",
     "https://discuss.pytorch.kr/t/smolvm-ai-vm/12692",
     "https://discuss.pytorch.kr/t/unkernel-linux-cloudflare-workers-feat/12689",
     "https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/torchcodec-1-0-pytorch/12795",
     "https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794",
     "https://discuss.pytorch.kr/t/12-20-12-23-ai-ai/12792",
-    "https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785"
+    "https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785",
+    "https://www.aitimes.com/news/articleView.html?idxno=218318",
+    "https://www.aitimes.com/news/articleView.html?idxno=218317",
+    "https://www.aitimes.com/news/articleView.html?idxno=218311",
+    "https://www.aitimes.com/news/articleView.html?idxno=218312",
+    "https://www.aitimes.com/news/articleView.html?idxno=218307",
+    "https://discuss.pytorch.kr/t/papertogether/12811",
+    "https://discuss.pytorch.kr/t/2026-langchain-personal-agent-hackathon-12-21/12809",
+    "https://discuss.pytorch.kr/t/12-23-4-ai-dapier-3/12807",
+    "https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779",
+    "https://discuss.pytorch.kr/t/macos-mcp/12803"
 ]
