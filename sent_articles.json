@@ -1,8 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218204",
-    "https://www.aitimes.com/news/articleView.html?idxno=218202",
-    "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
-    "https://www.aitimes.com/news/articleView.html?idxno=218205",
     "https://www.aitimes.com/news/articleView.html?idxno=218158",
     "https://www.aitimes.com/news/articleView.html?idxno=218203",
     "https://www.aitimes.com/news/articleView.html?idxno=218189",
@@ -98,5 +94,9 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218310",
     "https://www.aitimes.com/news/articleView.html?idxno=218303",
     "https://www.aitimes.com/news/articleView.html?idxno=218300",
-    "https://www.aitimes.com/news/articleView.html?idxno=218308"
+    "https://www.aitimes.com/news/articleView.html?idxno=218308",
+    "https://www.aitimes.com/news/articleView.html?idxno=218314",
+    "https://www.aitimes.com/news/articleView.html?idxno=218316",
+    "https://www.aitimes.com/news/articleView.html?idxno=218298",
+    "https://discuss.pytorch.kr/t/macos-mcp/12803"
 ]
