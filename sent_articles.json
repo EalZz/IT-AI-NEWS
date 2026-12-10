@@ -1,9 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/pdf/12770",
-    "https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769",
-    "https://www.aitimes.com/news/articleView.html?idxno=218198",
-    "https://www.aitimes.com/news/articleView.html?idxno=218199",
-    "https://www.aitimes.com/news/articleView.html?idxno=218172",
     "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734",
     "https://www.aitimes.com/news/articleView.html?idxno=218088",
     "https://www.aitimes.com/news/articleView.html?idxno=218209",
@@ -98,5 +93,10 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218293",
     "https://discuss.pytorch.kr/t/qwen4/12799",
     "https://www.aitimes.com/news/articleView.html?idxno=218299",
-    "https://www.aitimes.com/news/articleView.html?idxno=218304"
+    "https://www.aitimes.com/news/articleView.html?idxno=218304",
+    "https://www.aitimes.com/news/articleView.html?idxno=218305",
+    "https://www.aitimes.com/news/articleView.html?idxno=218292",
+    "https://www.aitimes.com/news/articleView.html?idxno=218306",
+    "https://discuss.pytorch.kr/t/qwen4-35b-moe-cpu-130-25-37-9gb/12801",
+    "https://discuss.pytorch.kr/t/boring-marketing-skills-ai-32/12780"
 ]
