@@ -1,7 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218242",
-    "https://www.aitimes.com/news/articleView.html?idxno=218245",
-    "https://www.aitimes.com/news/articleView.html?idxno=218261",
     "https://www.aitimes.com/news/articleView.html?idxno=218249",
     "https://discuss.pytorch.kr/t/formal-papers-google-deepmind-ai-2-5-lean-4/12778",
     "https://www.aitimes.com/news/articleView.html?idxno=218271",
@@ -98,5 +95,8 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218361",
     "https://www.aitimes.com/news/articleView.html?idxno=218348",
     "https://discuss.pytorch.kr/t/12-23-sllm-4-llm-ai-daive-3/12818",
-    "https://discuss.pytorch.kr/t/gitseed-git-pr/12783"
+    "https://discuss.pytorch.kr/t/gitseed-git-pr/12783",
+    "https://www.aitimes.com/news/articleView.html?idxno=218363",
+    "https://www.aitimes.com/news/articleView.html?idxno=218362",
+    "https://discuss.pytorch.kr/t/windows-11-rtx-3090-fp16-bf16-tf32/12824"
 ]

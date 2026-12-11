@@ -1,14 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/smolvm-ai-vm/12692",
-    "https://discuss.pytorch.kr/t/unkernel-linux-cloudflare-workers-feat/12689",
-    "https://discuss.pytorch.kr/t/12gb-gpu-cosmos-3-nano-ram-diffusers-feat-nvidia/12670",
-    "https://discuss.pytorch.kr/t/molt-mixture-of-loops-transformer-kv/12688",
-    "https://www.aitimes.com/news/articleView.html?idxno=218001",
-    "https://www.aitimes.com/news/articleView.html?idxno=218003",
-    "https://www.aitimes.com/news/articleView.html?idxno=217977",
-    "https://www.aitimes.com/news/articleView.html?idxno=217991",
-    "https://www.aitimes.com/news/articleView.html?idxno=217994",
-    "https://discuss.pytorch.kr/t/pphtml-bd-ppt-html-html-ppt-vba-webview2/12709",
     "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
     "https://discuss.pytorch.kr/t/olmicro-ai2-1-707-275m-2-7b-5/12698",
     "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/2026-langchain-personal-agent-hackathon-12-21/12809",
     "https://discuss.pytorch.kr/t/12-23-4-ai-dapier-3/12807",
     "https://discuss.pytorch.kr/t/fast-rua-3d-qwen3-8-27b/12779",
-    "https://discuss.pytorch.kr/t/macos-mcp/12803"
+    "https://discuss.pytorch.kr/t/macos-mcp/12803",
+    "https://www.aitimes.com/news/articleView.html?idxno=218363",
+    "https://www.aitimes.com/news/articleView.html?idxno=218362",
+    "https://www.aitimes.com/news/articleView.html?idxno=218360",
+    "https://www.aitimes.com/news/articleView.html?idxno=218361",
+    "https://www.aitimes.com/news/articleView.html?idxno=218348",
+    "https://discuss.pytorch.kr/t/windows-11-rtx-3090-fp16-bf16-tf32/12824",
+    "https://discuss.pytorch.kr/t/gitseed-git-pr/12783",
+    "https://discuss.pytorch.kr/t/12-23-sllm-4-llm-ai-daive-3/12818",
+    "https://discuss.pytorch.kr/t/fuse-llm/12674",
+    "https://discuss.pytorch.kr/t/human-md-ai-10/12651"
 ]
