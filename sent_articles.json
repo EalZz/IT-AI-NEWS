@@ -1,10 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218240",
-    "https://discuss.pytorch.kr/t/inkling-2-mini-6-14-45-feat-hugging-face-trl/12772",
-    "https://www.aitimes.com/news/articleView.html?idxno=218251",
-    "https://www.aitimes.com/news/articleView.html?idxno=218248",
-    "https://www.aitimes.com/news/articleView.html?idxno=218246",
-    "https://www.aitimes.com/news/articleView.html?idxno=218244",
     "https://www.aitimes.com/news/articleView.html?idxno=218238",
     "https://discuss.pytorch.kr/t/seedream-5-5-10-gpt-image-2-6-2026-12-06/12782",
     "https://discuss.pytorch.kr/t/meta-muse-ember-1-1-aa-36-41-30-12-15/12784",
@@ -98,5 +92,11 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218352",
     "https://www.aitimes.com/news/articleView.html?idxno=218355",
     "https://www.aitimes.com/news/articleView.html?idxno=218346",
-    "https://www.aitimes.com/news/articleView.html?idxno=218345"
+    "https://www.aitimes.com/news/articleView.html?idxno=218345",
+    "https://www.aitimes.com/news/articleView.html?idxno=218354",
+    "https://www.aitimes.com/news/articleView.html?idxno=218356",
+    "https://www.aitimes.com/news/articleView.html?idxno=218359",
+    "https://www.aitimes.com/news/articleView.html?idxno=218357",
+    "https://www.aitimes.com/news/articleView.html?idxno=218350",
+    "https://discuss.pytorch.kr/t/fuse-llm/12674"
 ]
