@@ -1,12 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/arm-cpu-4/12701",
-    "https://discuss.pytorch.kr/t/olmicro-ai2-1-707-275m-2-7b-5/12698",
-    "https://discuss.pytorch.kr/t/granite-docling-v2-500m-2b/12703",
-    "https://discuss.pytorch.kr/t/gpu-unlock-geforce-rtx-fp16-bf16-linux/12707",
-    "https://www.aitimes.com/news/articleView.html?idxno=218044",
-    "https://www.aitimes.com/news/articleView.html?idxno=218043",
-    "https://www.aitimes.com/news/articleView.html?idxno=218025",
-    "https://www.aitimes.com/news/articleView.html?idxno=218039",
     "https://www.aitimes.com/news/articleView.html?idxno=218042",
     "https://discuss.pytorch.kr/t/topic/12722",
     "https://discuss.pytorch.kr/t/12-6-12-14-ai/12720",
@@ -98,5 +90,13 @@
     "https://discuss.pytorch.kr/t/gitseed-git-pr/12783",
     "https://discuss.pytorch.kr/t/12-23-sllm-4-llm-ai-daive-3/12818",
     "https://discuss.pytorch.kr/t/fuse-llm/12674",
-    "https://discuss.pytorch.kr/t/human-md-ai-10/12651"
+    "https://discuss.pytorch.kr/t/human-md-ai-10/12651",
+    "https://www.aitimes.com/news/articleView.html?idxno=218379",
+    "https://www.aitimes.com/news/articleView.html?idxno=218378",
+    "https://www.aitimes.com/news/articleView.html?idxno=218377",
+    "https://www.aitimes.com/news/articleView.html?idxno=218376",
+    "https://www.aitimes.com/news/articleView.html?idxno=218375",
+    "https://discuss.pytorch.kr/t/openai-24-gpt-6-3-astra/12834",
+    "https://discuss.pytorch.kr/t/ai-1-ai/12831",
+    "https://discuss.pytorch.kr/t/anthropic-claude-duet-153/12817"
 ]
