@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218281",
-    "https://discuss.pytorch.kr/t/aithor-foundry-ai/12797",
     "https://discuss.pytorch.kr/t/specter3-ai2-4-specter-bench/12786",
     "https://www.aitimes.com/news/articleView.html?idxno=218297",
     "https://www.aitimes.com/news/articleView.html?idxno=218290",
@@ -98,5 +96,7 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218387",
     "https://www.aitimes.com/news/articleView.html?idxno=218382",
     "https://discuss.pytorch.kr/t/ebr-energy-based-reasoners/12716",
-    "https://www.aitimes.com/news/articleView.html?idxno=218386"
+    "https://www.aitimes.com/news/articleView.html?idxno=218386",
+    "https://discuss.pytorch.kr/t/cpu/12840",
+    "https://discuss.pytorch.kr/t/hwp-hwpx-rag-182/12839"
 ]
