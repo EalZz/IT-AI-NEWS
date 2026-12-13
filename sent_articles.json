@@ -1,5 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218292",
     "https://www.aitimes.com/news/articleView.html?idxno=218306",
     "https://discuss.pytorch.kr/t/qwen4-35b-moe-cpu-130-25-37-9gb/12801",
     "https://discuss.pytorch.kr/t/boring-marketing-skills-ai-32/12780",
@@ -98,5 +97,6 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218395",
     "https://www.aitimes.com/news/articleView.html?idxno=218393",
     "https://www.aitimes.com/news/articleView.html?idxno=218394",
-    "https://discuss.pytorch.kr/t/anneal-google-unsafe-rust-lean-4/12789"
+    "https://discuss.pytorch.kr/t/anneal-google-unsafe-rust-lean-4/12789",
+    "https://discuss.pytorch.kr/t/topic/12841"
 ]
