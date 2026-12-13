@@ -1,9 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218293",
-    "https://discuss.pytorch.kr/t/qwen4/12799",
-    "https://www.aitimes.com/news/articleView.html?idxno=218299",
-    "https://www.aitimes.com/news/articleView.html?idxno=218304",
-    "https://www.aitimes.com/news/articleView.html?idxno=218305",
     "https://www.aitimes.com/news/articleView.html?idxno=218292",
     "https://www.aitimes.com/news/articleView.html?idxno=218306",
     "https://discuss.pytorch.kr/t/qwen4-35b-moe-cpu-130-25-37-9gb/12801",
@@ -98,5 +93,10 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218390",
     "https://www.aitimes.com/news/articleView.html?idxno=218391",
     "https://www.aitimes.com/news/articleView.html?idxno=218388",
-    "https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839"
+    "https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839",
+    "https://www.aitimes.com/news/articleView.html?idxno=218392",
+    "https://www.aitimes.com/news/articleView.html?idxno=218395",
+    "https://www.aitimes.com/news/articleView.html?idxno=218393",
+    "https://www.aitimes.com/news/articleView.html?idxno=218394",
+    "https://discuss.pytorch.kr/t/anneal-google-unsafe-rust-lean-4/12789"
 ]
