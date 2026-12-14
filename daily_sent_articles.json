@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218075",
-    "https://discuss.pytorch.kr/t/macos/12736",
-    "https://discuss.pytorch.kr/t/e-means-meta-fair-k-means-25-epoch-10-1-epoch/12726",
-    "https://discuss.pytorch.kr/t/qwen3-0-6b-4-rl-6-6-82-3/12671",
-    "https://discuss.pytorch.kr/t/cellgemma-google-deepmind-gemma-4-e4b/12724",
-    "https://discuss.pytorch.kr/t/motifcode-motif-3/12715",
-    "https://www.aitimes.com/news/articleView.html?idxno=218102",
-    "https://www.aitimes.com/news/articleView.html?idxno=218106",
-    "https://www.aitimes.com/news/articleView.html?idxno=218100",
-    "https://www.aitimes.com/news/articleView.html?idxno=218121",
     "https://www.aitimes.com/news/articleView.html?idxno=218120",
     "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
     "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/topic/12841",
     "https://discuss.pytorch.kr/t/anneal-google-unsafe-rust-lean-4/12789",
     "https://discuss.pytorch.kr/t/cpu/12840",
-    "https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839"
+    "https://discuss.pytorch.kr/t/hwp-hwpx-rag-29-915/12839",
+    "https://www.aitimes.com/news/articleView.html?idxno=218410",
+    "https://www.aitimes.com/news/articleView.html?idxno=218445",
+    "https://www.aitimes.com/news/articleView.html?idxno=218444",
+    "https://www.aitimes.com/news/articleView.html?idxno=218437",
+    "https://www.aitimes.com/news/articleView.html?idxno=218406",
+    "https://discuss.pytorch.kr/t/llm/12858",
+    "https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849",
+    "https://discuss.pytorch.kr/t/deepx-npu-physical-ai-challenge-2027-27-1-8-4-18/12852",
+    "https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848",
+    "https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830"
 ]
