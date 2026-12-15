@@ -1,14 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218120",
-    "https://discuss.pytorch.kr/t/vlm-loc-3d-point-cloud-map/12746",
-    "https://discuss.pytorch.kr/t/minimax-m4-ascend-950dt-2-74t-moe/12743",
-    "https://discuss.pytorch.kr/t/ai-2026-python-ai/12744",
-    "https://discuss.pytorch.kr/t/molmoweb-2-27b/12742",
-    "https://discuss.pytorch.kr/t/kg-ict-ai-ax-12-21/12741",
-    "https://www.aitimes.com/news/articleView.html?idxno=218143",
-    "https://www.aitimes.com/news/articleView.html?idxno=218144",
-    "https://www.aitimes.com/news/articleView.html?idxno=218142",
-    "https://www.aitimes.com/news/articleView.html?idxno=218141",
     "https://www.aitimes.com/news/articleView.html?idxno=218140",
     "https://discuss.pytorch.kr/t/sglang-v1-0-0/12747",
     "https://discuss.pytorch.kr/t/topic/12748",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/solospec-nvidia-lora-llm/12849",
     "https://discuss.pytorch.kr/t/deepx-npu-physical-ai-challenge-2027-27-1-8-4-18/12852",
     "https://discuss.pytorch.kr/t/dpulse-vram-73mb-qwen3-5-qwen3-8/12848",
-    "https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830"
+    "https://discuss.pytorch.kr/t/universal-brain-model-meta-eeg-fmri-5/12830",
+    "https://www.aitimes.com/news/articleView.html?idxno=218460",
+    "https://www.aitimes.com/news/articleView.html?idxno=218463",
+    "https://www.aitimes.com/news/articleView.html?idxno=218473",
+    "https://www.aitimes.com/news/articleView.html?idxno=218475",
+    "https://www.aitimes.com/news/articleView.html?idxno=218478",
+    "https://discuss.pytorch.kr/t/6-claude-md-12/12874",
+    "https://discuss.pytorch.kr/t/ai-1/12873",
+    "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
+    "https://discuss.pytorch.kr/t/ai-fde-4/12871",
+    "https://discuss.pytorch.kr/t/p-accept-10/12854"
 ]
