@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218359",
-    "https://www.aitimes.com/news/articleView.html?idxno=218357",
     "https://www.aitimes.com/news/articleView.html?idxno=218350",
     "https://discuss.pytorch.kr/t/fuse-llm/12674",
     "https://www.aitimes.com/news/articleView.html?idxno=218360",
@@ -98,5 +96,7 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218410",
     "https://www.aitimes.com/news/articleView.html?idxno=218445",
     "https://www.aitimes.com/news/articleView.html?idxno=218444",
-    "https://discuss.pytorch.kr/t/llm/12858"
+    "https://discuss.pytorch.kr/t/llm/12858",
+    "https://discuss.pytorch.kr/t/deepseek-computer-use-v4-1-flash-1214-api/12864",
+    "https://discuss.pytorch.kr/t/openai-mac-chatgpt-skydive-pro-business/12862"
 ]
