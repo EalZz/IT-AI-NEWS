@@ -1,14 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/28-4-bleu-attention-is-all-you-need-2/12769",
-    "https://discuss.pytorch.kr/t/seedance-2-5-flash-8-1-55-3-11/12767",
-    "https://discuss.pytorch.kr/t/taskview-ai-mcp/12730",
-    "https://discuss.pytorch.kr/t/scenario-agent-skills-blender-unity-185/12732",
-    "https://www.aitimes.com/news/articleView.html?idxno=218236",
-    "https://www.aitimes.com/news/articleView.html?idxno=218235",
-    "https://www.aitimes.com/news/articleView.html?idxno=218211",
-    "https://www.aitimes.com/news/articleView.html?idxno=218212",
-    "https://www.aitimes.com/news/articleView.html?idxno=218227",
-    "https://discuss.pytorch.kr/t/mflashkv-gpu-ssd-kv-minimax-m4-i-o/12774",
     "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
     "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734",
     "https://www.aitimes.com/news/articleView.html?idxno=218273",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/anthropic-ai-ai-0-3-1-p-pdf-17p/12882",
     "https://discuss.pytorch.kr/t/google-gemini-decision-2-aa-decision-index-66-79-1m-0-10/12879",
     "https://discuss.pytorch.kr/t/llm/12878",
-    "https://discuss.pytorch.kr/t/3-ai/12889"
+    "https://discuss.pytorch.kr/t/3-ai/12889",
+    "https://www.aitimes.com/news/articleView.html?idxno=218629",
+    "https://www.aitimes.com/news/articleView.html?idxno=218593",
+    "https://www.aitimes.com/news/articleView.html?idxno=218599",
+    "https://www.aitimes.com/news/articleView.html?idxno=218603",
+    "https://www.aitimes.com/news/articleView.html?idxno=218626",
+    "https://discuss.pytorch.kr/t/unslop-anything-ai/12856",
+    "https://discuss.pytorch.kr/t/ai/12899",
+    "https://discuss.pytorch.kr/t/flashretrieve-gpu-bm25-splade-top-k/12868",
+    "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
+    "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893"
 ]
