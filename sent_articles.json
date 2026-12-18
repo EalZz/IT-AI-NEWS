@@ -1,10 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218460",
-    "https://www.aitimes.com/news/articleView.html?idxno=218463",
-    "https://www.aitimes.com/news/articleView.html?idxno=218473",
-    "https://www.aitimes.com/news/articleView.html?idxno=218475",
-    "https://www.aitimes.com/news/articleView.html?idxno=218478",
-    "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
     "https://discuss.pytorch.kr/t/6-claude-md-12/12874",
     "https://discuss.pytorch.kr/t/ai-1/12873",
     "https://www.aitimes.com/news/articleView.html?idxno=218456",
@@ -98,5 +92,11 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218601",
     "https://www.aitimes.com/news/articleView.html?idxno=218612",
     "https://www.aitimes.com/news/articleView.html?idxno=218608",
-    "https://www.aitimes.com/news/articleView.html?idxno=218607"
+    "https://www.aitimes.com/news/articleView.html?idxno=218607",
+    "https://www.aitimes.com/news/articleView.html?idxno=218620",
+    "https://www.aitimes.com/news/articleView.html?idxno=218624",
+    "https://www.aitimes.com/news/articleView.html?idxno=218625",
+    "https://www.aitimes.com/news/articleView.html?idxno=218623",
+    "https://www.aitimes.com/news/articleView.html?idxno=218621",
+    "https://discuss.pytorch.kr/t/flashretrieve-gpu-bm25-splade-top-k/12868"
 ]
