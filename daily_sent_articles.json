@@ -1,13 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/migrate-to-rust-google-c-python-unsafe-rust/12731",
-    "https://discuss.pytorch.kr/t/open-pdf-studio-mcp-ai-pdf/12734",
-    "https://www.aitimes.com/news/articleView.html?idxno=218273",
-    "https://www.aitimes.com/news/articleView.html?idxno=218250",
-    "https://www.aitimes.com/news/articleView.html?idxno=218247",
-    "https://www.aitimes.com/news/articleView.html?idxno=218259",
-    "https://www.aitimes.com/news/articleView.html?idxno=218268",
-    "https://discuss.pytorch.kr/t/torchtlx/12796",
-    "https://discuss.pytorch.kr/t/torchcodec-1-0-pytorch/12795",
     "https://discuss.pytorch.kr/t/claude-code-hwp-hwpx-json/12794",
     "https://discuss.pytorch.kr/t/12-20-12-23-ai-ai/12792",
     "https://discuss.pytorch.kr/t/openai-net-nemesiis-codex-exchange-sharepoint/12785",
@@ -98,5 +89,14 @@
     "https://discuss.pytorch.kr/t/ai/12899",
     "https://discuss.pytorch.kr/t/flashretrieve-gpu-bm25-splade-top-k/12868",
     "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
-    "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893"
+    "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
+    "https://www.aitimes.com/news/articleView.html?idxno=218646",
+    "https://www.aitimes.com/news/articleView.html?idxno=218647",
+    "https://www.aitimes.com/news/articleView.html?idxno=218645",
+    "https://www.aitimes.com/news/articleView.html?idxno=218648",
+    "https://www.aitimes.com/news/articleView.html?idxno=218644",
+    "https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881",
+    "https://discuss.pytorch.kr/t/open-skydive-opensky/12901",
+    "https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866",
+    "https://discuss.pytorch.kr/t/pytorch-2-16/12905"
 ]
