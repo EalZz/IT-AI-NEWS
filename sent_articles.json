@@ -1,7 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218633",
-    "https://www.aitimes.com/news/articleView.html?idxno=218628",
-    "https://www.aitimes.com/news/articleView.html?idxno=218627",
     "https://www.aitimes.com/news/articleView.html?idxno=218584",
     "https://www.aitimes.com/news/articleView.html?idxno=218637",
     "https://www.aitimes.com/news/articleView.html?idxno=218635",
@@ -98,5 +95,8 @@
     "https://discuss.pytorch.kr/t/agent-skills-aaif-3-4/12922",
     "https://www.aitimes.com/news/articleView.html?idxno=218743",
     "https://www.aitimes.com/news/articleView.html?idxno=218742",
-    "https://www.aitimes.com/news/articleView.html?idxno=218731"
+    "https://www.aitimes.com/news/articleView.html?idxno=218731",
+    "https://www.aitimes.com/news/articleView.html?idxno=218741",
+    "https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934",
+    "https://discuss.pytorch.kr/t/how-agents-work-ai-34/12933"
 ]
