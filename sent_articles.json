@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218743",
-    "https://www.aitimes.com/news/articleView.html?idxno=218742",
     "https://www.aitimes.com/news/articleView.html?idxno=218731",
     "https://www.aitimes.com/news/articleView.html?idxno=218741",
     "https://discuss.pytorch.kr/t/anthropic-claude-opus-5-6-sonnet-5-6-v2-opus/12934",
@@ -98,5 +96,7 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218833",
     "https://www.aitimes.com/news/articleView.html?idxno=218839",
     "https://www.aitimes.com/news/articleView.html?idxno=218841",
-    "https://discuss.pytorch.kr/t/inference-korea-meetup-2027/12975"
+    "https://discuss.pytorch.kr/t/inference-korea-meetup-2027/12975",
+    "https://discuss.pytorch.kr/t/topic/12981",
+    "https://discuss.pytorch.kr/t/ai-2d/12979"
 ]
