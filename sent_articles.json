@@ -1,9 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218718",
-    "https://www.aitimes.com/news/articleView.html?idxno=218722",
-    "https://www.aitimes.com/news/articleView.html?idxno=218715",
-    "https://www.aitimes.com/news/articleView.html?idxno=218684",
-    "https://www.aitimes.com/news/articleView.html?idxno=218674",
     "https://www.aitimes.com/news/articleView.html?idxno=218702",
     "https://www.aitimes.com/news/articleView.html?idxno=218719",
     "https://www.aitimes.com/news/articleView.html?idxno=218721",
@@ -98,5 +93,10 @@
     "https://discuss.pytorch.kr/t/lfm3-dflash2-liquid-ai-lfm3-4-5-drafter/12947",
     "https://www.aitimes.com/news/articleView.html?idxno=218831",
     "https://www.aitimes.com/news/articleView.html?idxno=218830",
-    "https://www.aitimes.com/news/articleView.html?idxno=218823"
+    "https://www.aitimes.com/news/articleView.html?idxno=218823",
+    "https://www.aitimes.com/news/articleView.html?idxno=218836",
+    "https://www.aitimes.com/news/articleView.html?idxno=218827",
+    "https://www.aitimes.com/news/articleView.html?idxno=218824",
+    "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
+    "https://discuss.pytorch.kr/t/executorch-arm/12968"
 ]
