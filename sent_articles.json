@@ -1,8 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218702",
-    "https://www.aitimes.com/news/articleView.html?idxno=218719",
-    "https://www.aitimes.com/news/articleView.html?idxno=218721",
-    "https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908",
     "https://discuss.pytorch.kr/t/12-24-5-gpu/12927",
     "https://www.aitimes.com/news/articleView.html?idxno=218681",
     "https://www.aitimes.com/news/articleView.html?idxno=218727",
@@ -98,5 +94,9 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218827",
     "https://www.aitimes.com/news/articleView.html?idxno=218824",
     "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
-    "https://discuss.pytorch.kr/t/executorch-arm/12968"
+    "https://discuss.pytorch.kr/t/executorch-arm/12968",
+    "https://www.aitimes.com/news/articleView.html?idxno=218840",
+    "https://www.aitimes.com/news/articleView.html?idxno=218835",
+    "https://www.aitimes.com/news/articleView.html?idxno=218834",
+    "https://www.aitimes.com/news/articleView.html?idxno=218838"
 ]
