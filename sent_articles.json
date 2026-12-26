@@ -1,5 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218787",
     "https://www.aitimes.com/news/articleView.html?idxno=218786",
     "https://www.aitimes.com/news/articleView.html?idxno=218784",
     "https://www.aitimes.com/news/articleView.html?idxno=218797",
@@ -98,5 +97,6 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218847",
     "https://discuss.pytorch.kr/t/meta-nvidia-torchtitan-vera-rubin-nvl72-muse-spark-open-4/13003",
     "https://www.aitimes.com/news/articleView.html?idxno=218882",
-    "https://www.aitimes.com/news/articleView.html?idxno=218879"
+    "https://www.aitimes.com/news/articleView.html?idxno=218879",
+    "https://discuss.pytorch.kr/t/llm-cpu-backpropagation-free-challenge/13004"
 ]
