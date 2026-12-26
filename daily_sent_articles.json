@@ -1,14 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/ace-music-v1-flash-8gb-gpu/12869",
-    "https://discuss.pytorch.kr/t/ai-fde-4/12871",
-    "https://discuss.pytorch.kr/t/p-accept-10/12854",
-    "https://www.aitimes.com/news/articleView.html?idxno=218530",
-    "https://www.aitimes.com/news/articleView.html?idxno=218503",
-    "https://www.aitimes.com/news/articleView.html?idxno=218505",
-    "https://www.aitimes.com/news/articleView.html?idxno=218506",
-    "https://www.aitimes.com/news/articleView.html?idxno=218520",
-    "https://discuss.pytorch.kr/t/llm-building-an-llm-inference-engine-from-scratch/12790",
-    "https://discuss.pytorch.kr/t/go-llm-ai-lobsters/12880",
     "https://discuss.pytorch.kr/t/gingerbread-house-llm-feat-artex-cve-bench/12884",
     "https://discuss.pytorch.kr/t/ai-aithor-foundry/12877",
     "https://discuss.pytorch.kr/t/topic/12876",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/llm-rag-5-163/13001",
     "https://discuss.pytorch.kr/t/sglang-omni-sglang/12911",
     "https://discuss.pytorch.kr/t/codeql-github/12980",
-    "https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978"
+    "https://discuss.pytorch.kr/t/claude-opus-5-6-sonnet-5-6/12978",
+    "https://www.aitimes.com/news/articleView.html?idxno=218891",
+    "https://www.aitimes.com/news/articleView.html?idxno=218890",
+    "https://www.aitimes.com/news/articleView.html?idxno=218889",
+    "https://www.aitimes.com/news/articleView.html?idxno=218888",
+    "https://www.aitimes.com/news/articleView.html?idxno=218887",
+    "https://discuss.pytorch.kr/t/ilogs-voyage-ai-llm-12-7-gpu/12921",
+    "https://discuss.pytorch.kr/t/cuda/13011",
+    "https://discuss.pytorch.kr/t/topic/13009",
+    "https://discuss.pytorch.kr/t/topic/13008",
+    "https://discuss.pytorch.kr/t/ai/13006"
 ]
