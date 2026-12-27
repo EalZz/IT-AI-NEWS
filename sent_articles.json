@@ -1,7 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218820",
-    "https://www.aitimes.com/news/articleView.html?idxno=218818",
-    "https://www.aitimes.com/news/articleView.html?idxno=218812",
     "https://discuss.pytorch.kr/t/27-01-19-ai/12956",
     "https://discuss.pytorch.kr/t/topic/12954",
     "https://www.aitimes.com/news/articleView.html?idxno=218789",
@@ -98,5 +95,8 @@
     "https://discuss.pytorch.kr/t/cuda/13011",
     "https://www.aitimes.com/news/articleView.html?idxno=218891",
     "https://www.aitimes.com/news/articleView.html?idxno=218890",
-    "https://www.aitimes.com/news/articleView.html?idxno=218889"
+    "https://www.aitimes.com/news/articleView.html?idxno=218889",
+    "https://www.aitimes.com/news/articleView.html?idxno=218896",
+    "https://www.aitimes.com/news/articleView.html?idxno=218893",
+    "https://discuss.pytorch.kr/t/awesome-free-ai-llm-api-gpu/12910"
 ]
