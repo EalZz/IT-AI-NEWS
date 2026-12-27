@@ -1,8 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/cryptoperpml-pytorch/12909",
-    "https://discuss.pytorch.kr/t/topic/12964",
-    "https://discuss.pytorch.kr/t/telegram/12962",
-    "https://www.aitimes.com/news/articleView.html?idxno=218783",
     "https://discuss.pytorch.kr/t/security-oversight-agent-google-deepmind/12948",
     "https://www.aitimes.com/news/articleView.html?idxno=218564",
     "https://www.aitimes.com/news/articleView.html?idxno=218826",
@@ -98,5 +94,9 @@
     "https://discuss.pytorch.kr/t/gpt-6-3-astra-vs-claude-opus-5-5-5-6/13012",
     "https://www.aitimes.com/news/articleView.html?idxno=218899",
     "https://discuss.pytorch.kr/t/dexter-1-steelman-labs-llm-0-8b/12969",
-    "https://www.aitimes.com/news/articleView.html?idxno=218897"
+    "https://www.aitimes.com/news/articleView.html?idxno=218897",
+    "https://www.aitimes.com/news/articleView.html?idxno=218895",
+    "https://www.aitimes.com/news/articleView.html?idxno=218898",
+    "https://www.aitimes.com/news/articleView.html?idxno=218900",
+    "https://discuss.pytorch.kr/t/qwen4-35b-a3b-rtx-5090-logit-bias-vs-lora-v3-1/13022"
 ]
