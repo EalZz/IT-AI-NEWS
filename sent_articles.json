@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218827",
-    "https://www.aitimes.com/news/articleView.html?idxno=218824",
     "https://discuss.pytorch.kr/t/inferrax-95b-moe-23gib-apple-silicon-rust/12966",
     "https://discuss.pytorch.kr/t/executorch-arm/12968",
     "https://www.aitimes.com/news/articleView.html?idxno=218840",
@@ -98,5 +96,7 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218903",
     "https://discuss.pytorch.kr/t/chronos-3-amazon/12920",
     "https://discuss.pytorch.kr/t/topic/13028",
-    "https://discuss.pytorch.kr/t/topic/13029"
+    "https://discuss.pytorch.kr/t/topic/13029",
+    "https://discuss.pytorch.kr/t/topic/13032",
+    "https://discuss.pytorch.kr/t/twilio-voice-ai-hackathon-1-26/13030"
 ]
