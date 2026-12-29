@@ -1,14 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/flashretrieve-gpu-bm25-splade-top-k/12868",
-    "https://discuss.pytorch.kr/t/agx-gemini-antigravity-claude-code/12861",
-    "https://discuss.pytorch.kr/t/opensky-skydive-mac-windows-linux-ai/12893",
-    "https://www.aitimes.com/news/articleView.html?idxno=218646",
-    "https://www.aitimes.com/news/articleView.html?idxno=218647",
-    "https://www.aitimes.com/news/articleView.html?idxno=218645",
-    "https://www.aitimes.com/news/articleView.html?idxno=218648",
-    "https://www.aitimes.com/news/articleView.html?idxno=218644",
-    "https://discuss.pytorch.kr/t/programmatic-inference-ibm/12881",
-    "https://discuss.pytorch.kr/t/open-skydive-opensky/12901",
     "https://discuss.pytorch.kr/t/code-proof-meta-lean-4-c/12866",
     "https://discuss.pytorch.kr/t/pytorch-2-16/12905",
     "https://www.aitimes.com/news/articleView.html?idxno=218666",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/aspas-labs-h100-1-1b-pascal-mini-base/13040",
     "https://discuss.pytorch.kr/t/ai-2027-4-cohere-labs/13018",
     "https://discuss.pytorch.kr/t/attention-lab-llm-83-by-pytorchkr/13010",
-    "https://discuss.pytorch.kr/t/anthropic-ai-ai-ai-r-d-51-ai/13019"
+    "https://discuss.pytorch.kr/t/anthropic-ai-ai-ai-r-d-51-ai/13019",
+    "https://www.aitimes.com/news/articleView.html?idxno=218989",
+    "https://www.aitimes.com/news/articleView.html?idxno=218957",
+    "https://www.aitimes.com/news/articleView.html?idxno=218988",
+    "https://www.aitimes.com/news/articleView.html?idxno=218953",
+    "https://www.aitimes.com/news/articleView.html?idxno=218984",
+    "https://discuss.pytorch.kr/t/mobius-1-flash-vllm-semantic-router-9b/13066",
+    "https://discuss.pytorch.kr/t/2b-cmu-ai-club-7/13042",
+    "https://discuss.pytorch.kr/t/span-100/13064",
+    "https://discuss.pytorch.kr/t/ai-6-pm-17/13060",
+    "https://discuss.pytorch.kr/t/microvm-ai-pdf-35p/13050"
 ]
