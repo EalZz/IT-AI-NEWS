@@ -1,5 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218900",
     "https://discuss.pytorch.kr/t/qwen4-35b-a3b-rtx-5090-logit-bias-vs-lora-v3-1/13022",
     "https://www.aitimes.com/news/articleView.html?idxno=218892",
     "https://www.aitimes.com/news/articleView.html?idxno=218901",
@@ -98,5 +97,6 @@
     "https://www.aitimes.com/news/articleView.html?idxno=218957",
     "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052",
     "https://www.aitimes.com/news/articleView.html?idxno=218778",
-    "https://discuss.pytorch.kr/t/kt-ax-formula-2027-2-16/13070"
+    "https://discuss.pytorch.kr/t/kt-ax-formula-2027-2-16/13070",
+    "https://discuss.pytorch.kr/t/moonari-core-p0-3m-addressrolereader/13071"
 ]
