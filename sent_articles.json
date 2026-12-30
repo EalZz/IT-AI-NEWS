@@ -1,6 +1,4 @@
 [
-    "https://www.aitimes.com/news/articleView.html?idxno=218895",
-    "https://www.aitimes.com/news/articleView.html?idxno=218898",
     "https://www.aitimes.com/news/articleView.html?idxno=218900",
     "https://discuss.pytorch.kr/t/qwen4-35b-a3b-rtx-5090-logit-bias-vs-lora-v3-1/13022",
     "https://www.aitimes.com/news/articleView.html?idxno=218892",
@@ -98,5 +96,7 @@
     "https://discuss.pytorch.kr/t/mobius-1-flash-vllm-semantic-router-9b/13066",
     "https://www.aitimes.com/news/articleView.html?idxno=218989",
     "https://www.aitimes.com/news/articleView.html?idxno=218957",
-    "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052"
+    "https://discuss.pytorch.kr/t/2dsd-uc-berkeley/13052",
+    "https://www.aitimes.com/news/articleView.html?idxno=218778",
+    "https://discuss.pytorch.kr/t/kt-ax-formula-2027-2-16/13070"
 ]
