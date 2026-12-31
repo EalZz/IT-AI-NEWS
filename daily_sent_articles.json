@@ -1,14 +1,4 @@
 [
-    "https://discuss.pytorch.kr/t/anyone3d-blender-3d/12906",
-    "https://www.aitimes.com/news/articleView.html?idxno=218681",
-    "https://www.aitimes.com/news/articleView.html?idxno=218727",
-    "https://www.aitimes.com/news/articleView.html?idxno=218726",
-    "https://www.aitimes.com/news/articleView.html?idxno=218725",
-    "https://www.aitimes.com/news/articleView.html?idxno=218684",
-    "https://discuss.pytorch.kr/t/12-24-5-gpu/12927",
-    "https://discuss.pytorch.kr/t/dspine-tencent-drafter/12908",
-    "https://discuss.pytorch.kr/t/anthropic-claude-code-stop/12913",
-    "https://discuss.pytorch.kr/t/01-14-r-d-ai-self-driving-lab-5/12925",
     "https://discuss.pytorch.kr/t/gpt-6-3-astra-openai-evals-promptfoo/12923",
     "https://www.aitimes.com/news/articleView.html?idxno=218746",
     "https://www.aitimes.com/news/articleView.html?idxno=218769",
@@ -98,5 +88,15 @@
     "https://discuss.pytorch.kr/t/knowledge-compiler/13045",
     "https://discuss.pytorch.kr/t/universal-scaling-law-meta-fair/13020",
     "https://discuss.pytorch.kr/t/moonari-core-p0/13072",
-    "https://discuss.pytorch.kr/t/moonari-core-p0-3m-addressrolereader/13071"
+    "https://discuss.pytorch.kr/t/moonari-core-p0-3m-addressrolereader/13071",
+    "https://www.aitimes.com/news/articleView.html?idxno=219081",
+    "https://www.aitimes.com/news/articleView.html?idxno=219079",
+    "https://www.aitimes.com/news/articleView.html?idxno=219040",
+    "https://www.aitimes.com/news/articleView.html?idxno=219080",
+    "https://www.aitimes.com/news/articleView.html?idxno=219078",
+    "https://discuss.pytorch.kr/t/fermion-neutrino-2-26-4b-4-80gb-2-rtx-5090-250-t-s-11-1/13083",
+    "https://discuss.pytorch.kr/t/marlin-kv-kv/13079",
+    "https://discuss.pytorch.kr/t/11-9b-mir-11b-2/13074",
+    "https://discuss.pytorch.kr/t/flito-apple-3-3d-3d/13065",
+    "https://discuss.pytorch.kr/t/muse-glimmer-1-5-30b-rtx-5090-3-basalt-0-11-0-8-8-1m/13077"
 ]
